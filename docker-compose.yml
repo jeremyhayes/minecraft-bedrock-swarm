@@ -3,7 +3,7 @@ version: '3.8'
 services:
 
   bedrock:
-    image: itzg/minecraft-bedrock-server:latest@sha256:ae2eff0d05045e33654781ca03bd32a7523bcbc6561be74fa2e8cc143e8586db
+    image: itzg/minecraft-bedrock-server:latest@sha256:9949fd51cbe26dddab6fc7dfb5d0997510f7e4bb6de9e908446f449f640875e8
     ports:
       - target: 19132
         published: 19132
